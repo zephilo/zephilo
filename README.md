@@ -1,0 +1,42 @@
+# Zephilo
+
+**Parental control for Windows, with a calm voice.** Zephilo helps kids stop on time and keeps them away from apps and sites they shouldn't use. Everything stays on your laptop: no cloud, no account, no subscription.
+
+**Control parental pentru Windows, cu o voce calmă.** Zephilo îi ajută pe copii să se oprească la timp și îi ține departe de aplicațiile și site-urile pe care nu ar trebui să le folosească. Totul rămâne pe laptop: fără cloud, fără cont, fără abonament.
+
+## Download · Descărcare
+
+Get the latest **Zephilo-Setup-x.y.z.exe** from [Releases](https://github.com/zephilo/zephilo/releases/latest).
+
+Descarcă ultimul **Zephilo-Setup-x.y.z.exe** din [Releases](https://github.com/zephilo/zephilo/releases/latest).
+
+## What it does
+
+- A timer for each session, with gentle warnings at 5 and 1 minute, then a *Time's up* screen.
+- Allowed hours, bedtime and daily limits.
+- Allow, limit or block each app. New apps wait for a parent's OK.
+- The Zephilo Browser, with web filters, SafeSearch and saved logins for each kid.
+- Activity, reports, and stars for stopping on time.
+- English and Romanian.
+
+## Install
+
+1. Run `Zephilo-Setup-x.y.z.exe` with an administrator account. You need Windows 10 (2004) or newer; Windows 11 is recommended.
+2. Leave **Open Zephilo now** checked at the end. The setup wizard creates the parents' passwords and a Standard Windows account for the kids.
+
+The setup is signed by **VALO TECH S.R.L.** If Windows shows *Windows protected your PC*, click **More info**, check that the publisher is VALO TECH S.R.L., then click **Run anyway**.
+
+To uninstall, open *Settings → Apps → Installed apps → Zephilo*. A parent has to type their password.
+
+## Instalare
+
+1. Rulează `Zephilo-Setup-x.y.z.exe` cu un cont de administrator. Ai nevoie de Windows 10 (2004) sau mai nou; recomandăm Windows 11.
+2. La final lasă bifat **Deschide Zephilo acum**. Ghidul de pornire creează parolele părinților și un cont Windows Standard pentru copii.
+
+Programul de instalare e semnat de **VALO TECH S.R.L.** Dacă Windows arată *Windows protected your PC*, apasă **More info**, verifică dacă editorul e VALO TECH S.R.L., apoi apasă **Run anyway**.
+
+Pentru dezinstalare deschide *Setări → Aplicații → Aplicații instalate → Zephilo*. Un părinte trebuie să-și scrie parola.
+
+## Problems · Probleme
+
+Open an [issue](https://github.com/zephilo/zephilo/issues).
