@@ -10,6 +10,10 @@ Get the latest **Zephilo-Setup-x.y.z.exe** from [Releases](https://github.com/ze
 
 Descarcă ultimul **Zephilo-Setup-x.y.z.exe** din [Releases](https://github.com/zephilo/zephilo/releases/latest).
 
+**The source code is private and is never published here. This repository holds only the signed installer.** The *Source code (zip)* and *Source code (tar.gz)* links that GitHub adds to every release contain only this page.
+
+**Codul sursă este privat și nu este publicat niciodată aici. Acest depozit conține doar programul de instalare semnat.** Linkurile *Source code (zip)* și *Source code (tar.gz)*, pe care GitHub le adaugă la fiecare versiune, conțin doar această pagină.
+
 ## What it does
 
 - A timer for each session, with gentle warnings at 5 and 1 minute, then a *Time's up* screen.
