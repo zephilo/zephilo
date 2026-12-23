@@ -6,9 +6,9 @@
 
 ## Download · Descărcare
 
-Get the latest **Zephilo-Setup-x.y.z.exe** from [Releases](https://github.com/zephilo/zephilo/releases/latest).
+Get the latest **Zephilo-Setup-x.y.z.exe** [here](https://grannybakes.ai/go/zephilo). Older versions are in [Releases](https://github.com/zephilo/zephilo/releases).
 
-Descarcă ultimul **Zephilo-Setup-x.y.z.exe** din [Releases](https://github.com/zephilo/zephilo/releases/latest).
+Descarcă ultimul **Zephilo-Setup-x.y.z.exe** [de aici](https://grannybakes.ai/go/zephilo). Versiunile mai vechi sunt în [Releases](https://github.com/zephilo/zephilo/releases).
 
 **The source code is private and is never published here. This repository holds only the signed installer.** The *Source code (zip)* and *Source code (tar.gz)* links that GitHub adds to every release contain only this page.
 
