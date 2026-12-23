@@ -1,14 +1,14 @@
 # Zephilo
 
-**Parental control for Windows, with a calm voice.** Zephilo helps kids stop on time and keeps them away from apps and sites they shouldn't use. Everything stays on your laptop: no cloud, no account, no subscription.
+**Parental control for Windows, with a calm voice.** Zephilo helps kids stop on time and keeps them away from apps and sites they shouldn't use. Your family's data stays on the PC. 14 days free, then 19 € a year for 2 PCs. No account. It never renews by itself. Prices, terms and privacy: [grannybakes.ai/zephilo](https://grannybakes.ai/zephilo).
 
-**Control parental pentru Windows, cu o voce calmă.** Zephilo îi ajută pe copii să se oprească la timp și îi ține departe de aplicațiile și site-urile pe care nu ar trebui să le folosească. Totul rămâne pe laptop: fără cloud, fără cont, fără abonament.
+**Control parental pentru Windows, cu o voce calmă.** Zephilo îi ajută pe copii să se oprească la timp și îi ține departe de aplicațiile și site-urile pe care nu ar trebui să le folosească. Datele familiei tale rămân pe calculator. 14 zile gratuit, apoi 19 € pe an pentru 2 calculatoare. Fără cont. Nu se reînnoiește singur. Prețuri, termeni și confidențialitate: [grannybakes.ai/zephilo/ro](https://grannybakes.ai/zephilo/ro).
 
 ## Download · Descărcare
 
-Get the latest **Zephilo-Setup-x.y.z.exe** [here](https://grannybakes.ai/go/zephilo). Older versions are in [Releases](https://github.com/zephilo/zephilo/releases).
+Get the latest **Zephilo-Setup-x.y.z.exe** [here](https://grannybakes.ai/go/zephilo). Every version is also in [Releases](https://github.com/zephilo/zephilo/releases).
 
-Descarcă ultimul **Zephilo-Setup-x.y.z.exe** [de aici](https://grannybakes.ai/go/zephilo). Versiunile mai vechi sunt în [Releases](https://github.com/zephilo/zephilo/releases).
+Descarcă ultimul **Zephilo-Setup-x.y.z.exe** [de aici](https://grannybakes.ai/go/zephilo). Toate versiunile sunt și în [Releases](https://github.com/zephilo/zephilo/releases).
 
 **The source code is private and is never published here. This repository holds only the signed installer.** The *Source code (zip)* and *Source code (tar.gz)* links that GitHub adds to every release contain only this page.
 
@@ -43,4 +43,6 @@ Pentru dezinstalare deschide *Setări → Aplicații → Aplicații instalate �
 
 ## Problems · Probleme
 
-Open an [issue](https://github.com/zephilo/zephilo/issues).
+Write to us at **support@grannybakes.ai**, or from Zephilo: *Settings → About → Write to us*. Please don't post a license key or an email address in a public issue.
+
+Scrie-ne la **support@grannybakes.ai** sau din Zephilo: *Setări → Despre → Scrie-ne*. Te rugăm să nu publici o cheie de licență sau o adresă de email într-un issue public.
